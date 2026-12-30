@@ -158,7 +158,7 @@ public class SettingsActivity extends Activity {
 
         LinearLayout credits = card(root);
         credits.addView(text("Credits / 鳴謝", 16, true));
-        TextView creditsText = text("Original author / 原作者: RibosomeK\nContributor / 貢獻者: unibluee · 極客重案組\nAcknowledgements / 致謝: DeepSeek, Gemini, Claude, ChatGPT", 14, false);
+        TextView creditsText = text("Original author / 原作者: RibosomeK\nContributor / 貢獻者: unibluee · 極客重案組™\nAcknowledgements / 鳴謝: DeepSeek, Gemini, ChatGPT", 14, false);
         creditsText.setPadding(0, dp(8), 0, 0);
         credits.addView(creditsText);
 
