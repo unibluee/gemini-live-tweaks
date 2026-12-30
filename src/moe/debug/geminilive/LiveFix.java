@@ -1,4 +1,4 @@
-package moe.debug.geminilive;
+package io.github.geekcrimesunit.geminilive;
 
 import android.app.Activity;
 import android.app.AndroidAppHelper;
@@ -80,9 +80,9 @@ public final class LiveFix implements IXposedHookLoadPackage {
     private static final String CHAT_CONTROLLER_ID =
             "com.google.android.apps.search.assistant.surfaces.voice.robin.data.ChatControllerId";
 
-    private static final String ACTION_HOTWORD_WAKE = "moe.debug.geminilive.ACTION_HOTWORD_WAKE";
-    private static final String ACTION_LIVE_STARTED = "moe.debug.geminilive.ACTION_LIVE_STARTED";
-    private static final String ACTION_LIVE_ENDED = "moe.debug.geminilive.ACTION_LIVE_ENDED";
+    private static final String ACTION_HOTWORD_WAKE = "io.github.geekcrimesunit.geminilive.ACTION_HOTWORD_WAKE";
+    private static final String ACTION_LIVE_STARTED = "io.github.geekcrimesunit.geminilive.ACTION_LIVE_STARTED";
+    private static final String ACTION_LIVE_ENDED = "io.github.geekcrimesunit.geminilive.ACTION_LIVE_ENDED";
     private static final String EXTRA_REASON = "reason";
 
     private static final int SHOW_SOURCE_ASSIST_GESTURE = 4;
@@ -168,9 +168,9 @@ public final class LiveFix implements IXposedHookLoadPackage {
 
     @Override
     public void handleLoadPackage(XC_LoadPackage.LoadPackageParam lp) {
-        if ("moe.debug.geminilive".equals(lp.packageName)) {
+        if ("io.github.geekcrimesunit.geminilive".equals(lp.packageName)) {
             try {
-                XposedHelpers.findAndHookMethod("moe.debug.geminilive.SettingsActivity",
+                XposedHelpers.findAndHookMethod("io.github.geekcrimesunit.geminilive.SettingsActivity",
                         lp.classLoader, "isModuleLoaded", new XC_MethodHook() {
                             @Override protected void beforeHookedMethod(MethodHookParam param) {
                                 param.setResult(true);

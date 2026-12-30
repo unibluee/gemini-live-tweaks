@@ -1,10 +1,10 @@
-package moe.debug.geminilive;
+package io.github.geekcrimesunit.geminilive;
 
 import android.net.Uri;
 
 /** Shared settings exposed by SettingsProvider and read by the GSA hooks. */
 public final class Config {
-    public static final String AUTHORITY = "moe.debug.geminilive.settings";
+    public static final String AUTHORITY = "io.github.geekcrimesunit.geminilive.settings";
     public static final Uri CONTENT_URI = Uri.parse("content://" + AUTHORITY);
     public static final String PREFS = "settings";
 

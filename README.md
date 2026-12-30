@@ -2,6 +2,12 @@
 
 An LSPosed module for the Google app (`com.google.android.googlequicksearchbox`). This fork adds in-chat Live routing, voice exit, Chinese display conversion, a multilingual settings screen, and compatibility work for Google app 17.84.16. It is not affiliated with Google.
 
+## Credits / 鳴謝 / Créditos
+
+Original author / 原作者: [RibosomeK](https://github.com/RibosomeK). Contributor / 貢獻者: [unibluee](https://github.com/unibluee) · [極客重案組 (Geek Crimes Unit)](https://github.com/geekcrimesunit). Acknowledgements / 致謝: DeepSeek, Gemini, Claude and ChatGPT.
+
+Version 1.7 uses application ID `io.github.geekcrimesunit.geminilive`; it installs separately from older versions and settings do not migrate automatically. Enable the new module in LSPosed and disable the older module to avoid duplicate hooks.
+
 ## English
 
 ### Features

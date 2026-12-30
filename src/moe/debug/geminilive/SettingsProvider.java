@@ -1,4 +1,4 @@
-package moe.debug.geminilive;
+package io.github.geekcrimesunit.geminilive;
 
 import android.content.ContentProvider;
 import android.content.ContentValues;

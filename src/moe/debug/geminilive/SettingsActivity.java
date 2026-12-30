@@ -1,4 +1,4 @@
-package moe.debug.geminilive;
+package io.github.geekcrimesunit.geminilive;
 
 import android.app.Activity;
 import android.content.ComponentName;
@@ -31,7 +31,7 @@ public class SettingsActivity extends Activity {
     public static boolean isModuleLoaded() {
         return false;
     }
-    private static final String LAUNCHER_ALIAS = "moe.debug.geminilive.Launcher";
+    private static final String LAUNCHER_ALIAS = "io.github.geekcrimesunit.geminilive.Launcher";
 
     private SharedPreferences prefs;
     private Switch defaultLiveSwitch;
@@ -155,6 +155,12 @@ public class SettingsActivity extends Activity {
         note.setTextColor(themeColor(android.R.attr.textColorSecondary));
         note.setPadding(0, dp(12), 0, 0);
         root.addView(note);
+
+        LinearLayout credits = card(root);
+        credits.addView(text("Credits / 鳴謝", 16, true));
+        TextView creditsText = text("Original author / 原作者: RibosomeK\nContributor / 貢獻者: unibluee · 極客重案組\nAcknowledgements / 致謝: DeepSeek, Gemini, Claude, ChatGPT", 14, false);
+        creditsText.setPadding(0, dp(8), 0, 0);
+        credits.addView(creditsText);
 
         return scroll;
     }
